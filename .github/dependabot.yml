@@ -11,7 +11,7 @@ updates:
       cargo:
         patterns: ["*"]
         update-types: ["minor", "patch"]
-    open-pull-requests-limit: 50
+    open-pull-requests-limit: 0
     ignore:
       # Do not update `libc` crate.
       # It was pinned in commit 6b31f9cb231b99bbeff16e44b6ff57373c046f9a to avoid breaking iOS build.
@@ -24,6 +24,7 @@ updates:
   # <https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot>
   - package-ecosystem: "github-actions"
     directory: "/"
+    open-pull-requests-limit: 0
     schedule:
       interval: "monthly"
     cooldown:
